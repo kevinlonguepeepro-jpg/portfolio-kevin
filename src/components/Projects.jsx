@@ -15,14 +15,16 @@ export default function Projects() {
         <h2 className="section__title">{projectsData.subtitle}</h2>
 
         <div className="projects__grid">
-          {projectsData.items.map((project) => (
+          {projectsData.items.map((project) => {
+            const hasContent = project.images?.length > 0 || project.videos?.length > 0
+            return (
             <div
               key={project.id}
               className={`projects__card ${hovered === project.id ? 'projects__card--hovered' : ''}`}
               onMouseEnter={() => setHovered(project.id)}
               onMouseLeave={() => setHovered(null)}
-              onClick={() => project.images?.length > 0 && setSelected(project)}
-              style={{ cursor: project.images?.length > 0 ? 'pointer' : 'default' }}
+              onClick={() => hasContent && setSelected(project)}
+              style={{ cursor: hasContent ? 'pointer' : 'default' }}
             >
               <div className="projects__image">
                 {project.cover ? (
@@ -42,12 +44,13 @@ export default function Projects() {
                     <span key={i} className="projects__tag">{tag}</span>
                   ))}
                 </div>
-                {project.images?.length > 0 && (
+                {hasContent && (
                   <p className="projects__cta">Voir le projet →</p>
                 )}
               </div>
             </div>
-          ))}
+            )
+          })}
         </div>
       </div>
 

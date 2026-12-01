@@ -41,6 +41,34 @@ export default function ProjectModal({ project, onClose }) {
           </div>
         </div>
 
+        {project.videos?.length > 0 && (
+          <div className="modal__videos">
+            {project.videos.map((video, i) =>
+              video.type === 'tiktok' ? (
+                <div key={i} className="modal__video modal__video--vertical">
+                  <iframe
+                    src={`https://www.tiktok.com/player/v1/${video.id}?music_info=1&description=1`}
+                    title={video.title}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                    loading="lazy"
+                  />
+                </div>
+              ) : (
+                <div key={i} className="modal__video">
+                  <iframe
+                    src={`https://www.youtube-nocookie.com/embed/${video.id}`}
+                    title={video.title}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                    loading="lazy"
+                  />
+                </div>
+              )
+            )}
+          </div>
+        )}
+
         {total > 0 && (
           <div className="modal__gallery">
             <div className="modal__image-wrapper">
