@@ -20,12 +20,14 @@ export default function Navbar() {
 
   return (
     <nav className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`}>
-      <a href="#hero" className="navbar__logo">KL</a>
+      <a href="#hero" className="navbar__logo">KL®</a>
 
       <ul className={`navbar__links ${menuOpen ? 'navbar__links--open' : ''}`}>
-        {links.map(link => (
+        {links.map((link, i) => (
           <li key={link.href}>
-            <a href={link.href} onClick={() => setMenuOpen(false)}>{link.label}</a>
+            <a href={link.href} onClick={() => setMenuOpen(false)}>
+              <span className="navbar__num">0{i + 1}</span> {link.label}
+            </a>
           </li>
         ))}
       </ul>

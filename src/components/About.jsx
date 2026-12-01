@@ -7,10 +7,25 @@ export default function About() {
   return (
     <section className="about section" id="about" ref={ref}>
       <div className="container">
+        <div className="section__head">
+          <h2 className="section__title">À propos</h2>
+          <p className="section__label">01 / Design, photo &amp; communication</p>
+        </div>
+
         <div className="about__grid">
+          {aboutData.photo && (
+            <div className="about__card">
+              <img src={aboutData.photo} alt="Kevin Longuepée" className="about__photo" />
+              <dl className="about__id">
+                <dt>Nom</dt><dd>K. Longuepée</dd>
+                <dt>Diplôme</dt><dd>BUT MMI</dd>
+                <dt>Base</dt><dd>Lens / Béthune</dd>
+                <dt>Statut</dt><dd>Freelance</dd>
+              </dl>
+            </div>
+          )}
+
           <div className="about__text">
-            <p className="section__label">À propos</p>
-            <h2 className="section__title">Design, photo<br />& communication.</h2>
             {aboutData.bio.map((paragraph, i) => (
               <p key={i} className="about__paragraph">{paragraph}</p>
             ))}
@@ -19,18 +34,10 @@ export default function About() {
                 href={aboutData.adobePortfolio}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn btn--primary"
+                className="btn btn--ghost"
               >
                 Voir le portfolio Adobe ↗
               </a>
-            )}
-          </div>
-
-          <div className="about__side">
-            {aboutData.photo && (
-              <div className="about__photo-wrapper">
-                <img src={aboutData.photo} alt="Kevin Longuepée" className="about__photo" />
-              </div>
             )}
             <div className="about__stats">
               {aboutData.stats.map((stat, i) => (

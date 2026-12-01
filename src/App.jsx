@@ -6,6 +6,7 @@ import Projects from './components/Projects'
 import Experience from './components/Experience'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import RotatingBadge from './components/RotatingBadge'
 import './index.css'
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <RotatingBadge />
     </>
   )
 }

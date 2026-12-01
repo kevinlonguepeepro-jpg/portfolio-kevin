@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import contactData from '../data/contact.json'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
@@ -21,16 +22,32 @@ const icons = {
 
 export default function Contact() {
   const ref = useScrollReveal()
+  const [copied, setCopied] = useState(false)
+
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(contactData.email)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 1800)
+    } catch {
+      window.location.href = `mailto:${contactData.email}`
+    }
+  }
 
   return (
     <section className="contact section" id="contact" ref={ref}>
-      <div className="container contact__container">
-        <p className="section__label">Contact</p>
-        <h2 className="section__title">{contactData.subtitle}</h2>
+      <div className="container">
+        <p className="section__label">05 / Contact</p>
+        <h2 className="contact__title">Un projet ?<br />Parlons-en.</h2>
 
-        <a href={`mailto:${contactData.email}`} className="contact__email">
-          {contactData.email}
-        </a>
+        <div className="contact__mail">
+          <a href={`mailto:${contactData.email}`} className="contact__email">
+            {contactData.email}
+          </a>
+          <button type="button" className="contact__copy" onClick={copyEmail}>
+            {copied ? 'E-mail copié !' : "Copier l'e-mail"}
+          </button>
+        </div>
 
         <div className="contact__links">
           {contactData.links.map((link, i) => (
