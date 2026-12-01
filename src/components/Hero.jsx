@@ -48,8 +48,13 @@ export default function Hero() {
       target = Math.max(0, Math.min(100 - BAND, pct))
     }
 
-    if (!reduce) {
-      if (finePointer) window.addEventListener('mousemove', onMove, { passive: true })
+    // Le suivi de la souris est piloté par l'utilisateur : on le garde même si
+    // Windows a désactivé les « effets d'animation » (prefers-reduced-motion).
+    // Seul le balayage automatique sur tactile est coupé dans ce cas.
+    if (finePointer) {
+      window.addEventListener('mousemove', onMove, { passive: true })
+      raf = requestAnimationFrame(tick)
+    } else if (!reduce) {
       raf = requestAnimationFrame(tick)
     }
 
