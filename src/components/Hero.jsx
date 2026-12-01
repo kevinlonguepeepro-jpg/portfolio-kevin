@@ -44,7 +44,7 @@ export default function Hero() {
         <span>{heroData.name}</span>
         <span>Chargé de communication</span>
         <span>{heroData.location || 'Hauts-de-France, FR'}</span>
-        <span className="hero__dispo">● Dispo freelance</span>
+        <span className="hero__dispo">● Disponible</span>
       </div>
 
       <h1 className="hero__title" ref={titleRef} aria-label={lines.join(' ')}>

@@ -7,7 +7,7 @@ export default function RotatingBadge() {
         </defs>
         <circle cx="60" cy="60" r="59" className="badge__bg" />
         <text className="badge__text">
-          <textPath href="#badge-circle">DISPONIBLE EN FREELANCE • CONTACT • </textPath>
+          <textPath href="#badge-circle">ME CONTACTER • PARLONS-EN • CONTACT •</textPath>
         </text>
       </svg>
       <span className="badge__core">↗</span>

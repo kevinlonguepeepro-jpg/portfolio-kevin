@@ -20,7 +20,6 @@ export default function About() {
                 <dt>Nom</dt><dd>K. Longuepée</dd>
                 <dt>Diplôme</dt><dd>BUT MMI</dd>
                 <dt>Base</dt><dd>Lens / Béthune</dd>
-                <dt>Statut</dt><dd>Freelance</dd>
               </dl>
             </div>
           )}
@@ -29,16 +28,6 @@ export default function About() {
             {aboutData.bio.map((paragraph, i) => (
               <p key={i} className="about__paragraph">{paragraph}</p>
             ))}
-            {aboutData.adobePortfolio && (
-              <a
-                href={aboutData.adobePortfolio}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn--ghost"
-              >
-                Voir le portfolio Adobe ↗
-              </a>
-            )}
             <div className="about__stats">
               {aboutData.stats.map((stat, i) => (
                 <div key={i} className="about__stat">
