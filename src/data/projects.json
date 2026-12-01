@@ -11,7 +11,7 @@
       "images": [
         "/images/eduk_1.png",
         "/images/eduk_2.jpg",
-        "/images/eduk_3.png"
+        "/images/eduk_3.jpg"
       ],
       "tags": ["Photoshop", "Illustrator"]
     },
@@ -68,19 +68,19 @@
       "title": "Création visuelle",
       "category": "Print",
       "description": "Design d'affiche et de cover - Evenements, Sports, Musique.",
-      "cover": "/images/affiche_1.png",
+      "cover": "/images/affiche_1.jpg",
       "images": [
-        "/images/affiche_1.png",
-        "/images/affiche_2.png",
+        "/images/affiche_1.jpg",
+        "/images/affiche_2.jpg",
         "/images/cover_1.jpg",
         "/images/cover_2.jpg",
         "/images/cover_3.jpg",
         "/images/cover_4.jpg",
         "/images/affiche_3.jpg",
-        "/images/affiche_4.png",
-        "/images/affiche_5.png",
-        "/images/affiche_6.png",
-        "/images/affiche_7.png"
+        "/images/affiche_4.jpg",
+        "/images/affiche_5.jpg",
+        "/images/affiche_6.jpg",
+        "/images/affiche_7.jpg"
       ],
       "tags": ["InDesign", "Illustrator"]
     },
@@ -96,7 +96,7 @@
         "/images/minia/minia_copie.jpg",
         "/images/minia/IMG_5020.jpg",
         "/images/minia/IMG_6047.jpg",
-        "/images/minia/minia_6.png",
+        "/images/minia/minia_6.jpg",
         "/images/minia/minia_7.jpg"
       ],
       "tags": ["Photoshop", "Figma"]
@@ -110,11 +110,11 @@
       "images": [
         "/images/6scroll.jpg",
         "/images/Artboard_1.jpg",
-        "/images/Artboard_2.png",
-        "/images/Artboard_3.png",
-        "/images/Artboard_4.png",
-        "/images/Artboard_5.png",
-        "/images/Artboard_7.png"
+        "/images/Artboard_2.jpg",
+        "/images/Artboard_3.jpg",
+        "/images/Artboard_4.jpg",
+        "/images/Artboard_5.jpg",
+        "/images/Artboard_7.jpg"
       ],
       "tags": ["Photoshop", "Illustrator"]
     },
