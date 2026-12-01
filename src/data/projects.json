@@ -7,11 +7,11 @@
       "title": "Eduk ton chien",
       "category": "Identité visuelle",
       "description": "Création complète d'une identité visuelle pour une éducatrice canine.",
-      "cover": "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/49b41255-ceb0-4ec7-8318-721013082375_rw_600.png?h=803e4275fa9364210cb21457f6d00454",
+      "cover": "/images/eduk_1.png",
       "images": [
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/49b41255-ceb0-4ec7-8318-721013082375_rw_600.png?h=803e4275fa9364210cb21457f6d00454",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/e17ad204-ddc4-4ac2-ab52-6cad595aabc3_rw_1200.jpg?h=2fc3403f731b34a42e0d42514e1db053",
-        "http://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/293e0c3a-b438-4f7f-95ad-e1c569438899_rw_1920.png?h=aa8c59fd14bc3e040a46a61153f2595f"
+        "/images/eduk_1.png",
+        "/images/eduk_2.jpg",
+        "/images/eduk_3.png"
       ],
       "tags": ["Photoshop", "Illustrator"]
     },
@@ -32,10 +32,10 @@
         "/images/pizza_2.jpg",
         "/images/pizza_3.jpg",
         "/images/pizza_4.jpg",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/04c1af7e-7bd7-4d66-96b8-761ed3184203_rw_1920.jpg?h=3b6ed4f03d0942fc3a5f13cf2531df6c",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/fb20eec0-b693-4ca5-b363-812deb1e6f0d_rw_600.jpg?h=5f5685664344433b6edb4be6d9c19b06",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/8812cb42-fb69-4c4d-ac42-cf9ada84ce10_rw_1920.JPG?h=7cc5509854a4aae79cf1c32b310855c0",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/ac1d8dd5-92b4-423c-abaa-e614dc925c07_rw_1920.jpg?h=2bcdd5e4bb26a4197c8ea3fe9eca2ee0"
+        "/images/photo_1.jpg",
+        "/images/photo_2.jpg",
+        "/images/photo_3.jpg",
+        "/images/photo_4.jpg"
       ],
       "tags": ["Lightroom", "Photoshop"]
     },
@@ -68,19 +68,19 @@
       "title": "Création visuelle",
       "category": "Print",
       "description": "Design d'affiche et de cover - Evenements, Sports, Musique.",
-      "cover": "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/476521e4-0aa5-445f-9213-164d29974525_rw_1920.png?h=e5d566e15721e83d69bbab292ba2ef98",
+      "cover": "/images/affiche_1.png",
       "images": [
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/476521e4-0aa5-445f-9213-164d29974525_rw_1920.png?h=e5d566e15721e83d69bbab292ba2ef98",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/1e3ac99a-8d6e-40b1-8a34-6b1a262b4a22.png?h=e3af82c612c3d34b1d44cbad3ac71777",
+        "/images/affiche_1.png",
+        "/images/affiche_2.png",
         "/images/cover_1.jpg",
         "/images/cover_2.jpg",
         "/images/cover_3.jpg",
         "/images/cover_4.jpg",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/e2428110-4724-4c2a-9990-9fbf72d26bdc_rw_1920.jpeg?h=fdcc1a1474ad17f29dbf5b7afdee3fac",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/659f7227-119c-4fc1-b626-356d9b8e4c33_rw_1200.png?h=3f5aa29b89764f58cf3218b92b75d0b0",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/9ef8408b-4988-493a-9800-93bff8643c7c_rw_1200.png?h=0052b05648be5fd2d9d0e0d4f2d01434",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/3f5c26d5-41df-4add-9f39-60a0539824d7_rw_1920.png?h=cd23a7a5a502e3cb0da8dbe87ccae908",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/7e2fffe2-bbe4-4cb3-8828-e34b23d67037_rw_1920.png?h=276add7ea316a64f31a1c62de5ec856f"
+        "/images/affiche_3.jpg",
+        "/images/affiche_4.png",
+        "/images/affiche_5.png",
+        "/images/affiche_6.png",
+        "/images/affiche_7.png"
       ],
       "tags": ["InDesign", "Illustrator"]
     },
@@ -96,8 +96,8 @@
         "/images/minia/minia_copie.jpg",
         "/images/minia/IMG_5020.jpg",
         "/images/minia/IMG_6047.jpg",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/f6f7b7bb-21dc-4d37-8f46-7296281c28ad_rw_1920.png?h=c3f0aa1d692edf5f6b8258d1832ba736",
-        "https://cdn.myportfolio.com/a629a3c2-2c7f-450d-9e5e-19f3a2defe16/d710830c-d15f-46f3-a9ef-a06298e7528f_rw_1200.JPG?h=fd4fcbd110f1fae81bf6cda1659de6f1"
+        "/images/minia/minia_6.png",
+        "/images/minia/minia_7.jpg"
       ],
       "tags": ["Photoshop", "Figma"]
     },
