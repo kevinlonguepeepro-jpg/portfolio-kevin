@@ -425,8 +425,12 @@ button { font: inherit; }
   font-size: clamp(28px, 4vw, 56px);
   line-height: 1;
   white-space: nowrap;
-  color: transparent;
-  -webkit-text-stroke: 1.2px var(--ink);
+  /* Contour sans traits parasites : la police variable a des formes qui se
+     chevauchent (triangles dans le « D »). On trace un contour 2× plus épais
+     derrière un remplissage couleur fond, qui masque les traits internes. */
+  color: var(--bg);
+  -webkit-text-stroke: 2.4px var(--ink);
+  paint-order: stroke fill;
 }
 
 .skills__track span.is-accent { color: var(--accent); -webkit-text-stroke: 0; }
