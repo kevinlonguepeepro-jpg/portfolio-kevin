@@ -234,8 +234,9 @@ button { font: inherit; }
   position: absolute;
   top: -60px;
   bottom: -40px;
-  left: 44%;
+  left: calc(var(--bx, 44) * 1%);
   width: 15%;
+  will-change: left;
   background: var(--accent);
   z-index: 0;
 }
@@ -251,7 +252,7 @@ button { font: inherit; }
   inset: 0;
   z-index: 2;
   color: var(--bg);
-  clip-path: inset(-60px 41% -60px 44%);
+  clip-path: inset(-60px calc((85 - var(--bx, 44)) * 1%) -60px calc(var(--bx, 44) * 1%));
 }
 
 .hero__outline {
@@ -354,7 +355,6 @@ button { font: inherit; }
   aspect-ratio: 4 / 4.4;
   object-fit: cover;
   border-radius: 12px;
-  filter: grayscale(1) contrast(1.08);
 }
 
 .about__id {

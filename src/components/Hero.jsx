@@ -18,7 +18,46 @@ export default function Hero() {
       t.style.setProperty('--off', off.toFixed(1))
     }
     window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
+
+    // La bande orange suit la souris (avec un léger amorti)
+    const BAND = 15 // largeur de la bande en % du titre
+    const START = 44
+    let current = START
+    let target = START
+    let raf = 0
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches
+
+    const tick = (time) => {
+      const t = titleRef.current
+      if (!t) return
+      if (!finePointer) {
+        // Mobile / tactile : balayage lent et automatique
+        target = START + Math.sin(time / 1600) * 30
+      }
+      current += (target - current) * 0.12
+      t.style.setProperty('--bx', current.toFixed(2))
+      raf = requestAnimationFrame(tick)
+    }
+
+    const onMove = (e) => {
+      const t = titleRef.current
+      if (!t) return
+      const rect = t.getBoundingClientRect()
+      const pct = ((e.clientX - rect.left) / rect.width) * 100 - BAND / 2
+      target = Math.max(0, Math.min(100 - BAND, pct))
+    }
+
+    if (!reduce) {
+      if (finePointer) window.addEventListener('mousemove', onMove, { passive: true })
+      raf = requestAnimationFrame(tick)
+    }
+
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('mousemove', onMove)
+      cancelAnimationFrame(raf)
+    }
   }, [])
 
   const cards = projectsData.items.filter((p) => p.cover).slice(0, 6)
